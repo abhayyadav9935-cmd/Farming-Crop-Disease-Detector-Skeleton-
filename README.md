@@ -1,5 +1,4 @@
-# Farming Crop Disease Detector 🌾🔬
-# Crop Disease Detector
+# Farming Crop Disease Detector 🌾
 
 100% Offline. Built for Rural Farmers without Internet Access.
 
